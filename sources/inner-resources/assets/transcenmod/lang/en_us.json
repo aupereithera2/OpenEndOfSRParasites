@@ -1,0 +1,10 @@
+{
+  "entity.transcenmod.transcenzombie": "\u00a7c\u00a7lTRANSCENDENCE ZOMBIE",
+  "item.transcenmod.transcen_zombie_spawn_egg": "Spawn \u00a7c\u00a7lTRANSCENDENCE ZOMBIE",
+  "item.transcenmod.death": "death",
+  "item.transcenmod.transcen_clearer": "transcen clearer",
+  "item.transcenmod.end_of_srparasites": "End of SRParasites",
+  "itemGroup.transcenmod": "\u00a7c\u00a7lTranscendence MOD",
+  "subtitles.transcenmod.music": "Hell River flows",
+  "entity.transcenmod.transcen_lightning_bolt": "\u00a7c\u00a7lTRANSCENDENCE LIGHTNING"
+}

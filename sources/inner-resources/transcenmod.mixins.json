@@ -1,0 +1,50 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.transcenmod.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "transcenmod.refmap.json",
+  "plugin": "com.example.transcenmod.early.EarlyPlugin",
+  "mixins": [
+    "AllReturnBossBarMixin",
+    "ChunkMapDefenseMixin",
+    "ChunkMapTrackedEntityDefenseMixin",
+    "ClassInstanceMultiMapBanEntityMixin",
+    "ClassInstanceMultiMapDefenseEntityMixin",
+    "CommandsMixin",
+    "EntityLookupBanEntityMixin",
+    "EntityRemovalDefenseMixin",
+    "EntityLookupDefenseEntityMixin",
+    "EntitySectionBanEntityMixin",
+    "EntitySectionDefenseEntityMixin",
+    "EntitySectionStorageDefenseMixin",
+    "EntityTickListDefenseEntityMixin",
+    "LivingEntityMixin",
+    "PersistentEntitySectionManagerBanEntityMixin",
+    "PersistentEntitySectionManagerCallbackDefenseMixin",
+    "PersistentEntitySectionManagerMixin",
+    "PersistentEntitySectionManagerDefenseEntityMixin",
+    "PlayerAttackMixin",
+    "PlayerHealthMixin",
+    "PlayerTickMixin",
+    "ServerChunkCacheDefenseMixin",
+    "ServerLevelEntityCallbacksDefenseMixin",
+    "ServerLevelJoinMixin",
+    "ServerLevelTickMixin"
+  ],
+  "client": [
+    "ClientLevelEntityCallbacksDefenseMixin",
+    "ClientLevelJoinMixin",
+    "ForgeGuiOverlayMixin",
+    "GuiRenderMixin",
+    "LevelRendererMixin",
+    "LivingEntityRendererMixin",
+    "MinecraftTickMixin",
+    "RenderSystemFlipMixin",
+    "TransientEntitySectionManagerCallbackDefenseMixin",
+    "TransientEntitySectionManagerDefenseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

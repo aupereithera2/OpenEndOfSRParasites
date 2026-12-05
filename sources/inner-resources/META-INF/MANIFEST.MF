@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Specification-Title: transcenmod
+Specification-Vendor: AuperEithera
+Specification-Version: 1
+Implementation-Title: transcenzombie-v4.2
+Implementation-Version: 4.2
+Implementation-Vendor: AuperEithera
+Implementation-Timestamp: 2026-11-01T02:03:57-0800
+MixinConfigs: transcenmod.mixins.json
+

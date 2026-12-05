@@ -1,0 +1,39 @@
+modLoader="javafml"
+
+loaderVersion="[47,)"
+
+license="666"
+
+[[mods]]
+
+modId="transcenmod"
+
+version="4.2"
+
+displayName="transcenzombie-v4.2"
+
+authors="AuperEithera"
+
+accessTransformers = ["META-INF/accesstransformer.cfg"]
+
+description='''instantly kill mod.'''
+
+[[dependencies.transcenmod]]
+
+    modId="forge"
+
+    mandatory=true
+
+    versionRange="[47,)"
+
+    ordering="NONE"
+
+    side="BOTH"
+
+[[dependencies.transcenmod]]
+    modId="minecraft"
+    mandatory=true
+
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

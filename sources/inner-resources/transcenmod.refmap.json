@@ -1,0 +1,260 @@
+{
+  "mappings": {
+    "com/example/transcenmod/mixin/PersistentEntitySectionManagerBanEntityMixin": {
+      "addEntity(Lnet/minecraft/world/level/entity/EntityAccess;Z)Z": "Lnet/minecraft/world/level/entity/PersistentEntitySectionManager;m_157538_(Lnet/minecraft/world/level/entity/EntityAccess;Z)Z"
+    },
+    "com/example/transcenmod/mixin/PersistentEntitySectionManagerCallbackDefenseMixin": {
+      "onRemove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V": "Lnet/minecraft/world/level/entity/PersistentEntitySectionManager$Callback;m_142472_(Lnet/minecraft/world/entity/Entity$RemovalReason;)V"
+    },
+    "com/example/transcenmod/mixin/TransientEntitySectionManagerDefenseMixin": {
+      "removeSectionIfEmpty(JLnet/minecraft/world/level/entity/EntitySection;)V": "Lnet/minecraft/world/level/entity/TransientEntitySectionManager;m_157648_(JLnet/minecraft/world/level/entity/EntitySection;)V"
+    },
+    "com/example/transcenmod/mixin/TransientEntitySectionManagerCallbackDefenseMixin": {
+      "onRemove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V": "Lnet/minecraft/world/level/entity/TransientEntitySectionManager$Callback;m_142472_(Lnet/minecraft/world/entity/Entity$RemovalReason;)V"
+    },
+    "com/example/transcenmod/mixin/ServerLevelEntityCallbacksDefenseMixin": {
+      "onTrackingEnd(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/server/level/ServerLevel$EntityCallbacks;m_141981_(Lnet/minecraft/world/entity/Entity;)V",
+      "onTickingEnd(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/server/level/ServerLevel$EntityCallbacks;m_141983_(Lnet/minecraft/world/entity/Entity;)V",
+      "onDestroyed(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/server/level/ServerLevel$EntityCallbacks;m_141986_(Lnet/minecraft/world/entity/Entity;)V"
+    },
+    "com/example/transcenmod/mixin/ClientLevelEntityCallbacksDefenseMixin": {
+      "onTrackingEnd(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/client/multiplayer/ClientLevel$EntityCallbacks;m_141981_(Lnet/minecraft/world/entity/Entity;)V",
+      "onTickingEnd(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/client/multiplayer/ClientLevel$EntityCallbacks;m_141983_(Lnet/minecraft/world/entity/Entity;)V",
+      "onDestroyed(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/client/multiplayer/ClientLevel$EntityCallbacks;m_141986_(Lnet/minecraft/world/entity/Entity;)V"
+    },
+    "com/example/transcenmod/mixin/ServerChunkCacheDefenseMixin": {
+      "removeEntity(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/server/level/ServerChunkCache;m_8443_(Lnet/minecraft/world/entity/Entity;)V"
+    },
+    "com/example/transcenmod/mixin/ChunkMapDefenseMixin": {
+      "removeEntity(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/server/level/ChunkMap;m_140331_(Lnet/minecraft/world/entity/Entity;)V"
+    },
+    "com/example/transcenmod/mixin/ChunkMapTrackedEntityDefenseMixin": {
+      "broadcastRemoved()V": "Lnet/minecraft/server/level/ChunkMap$TrackedEntity;m_140482_()V"
+    },
+    "com/example/transcenmod/mixin/EntitySectionStorageDefenseMixin": {
+      "remove(J)V": "Lnet/minecraft/world/level/entity/EntitySectionStorage;m_156897_(J)V"
+    },
+    "com/example/transcenmod/mixin/EntityRemovalDefenseMixin": {
+      "setRemoved(Lnet/minecraft/world/entity/Entity$RemovalReason;)V": "Lnet/minecraft/world/entity/Entity;m_142467_(Lnet/minecraft/world/entity/Entity$RemovalReason;)V",
+      "isRemoved()Z": "Lnet/minecraft/world/entity/Entity;m_213877_()Z",
+      "isAlive()Z": "Lnet/minecraft/world/entity/Entity;m_6084_()Z",
+      "remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V": "Lnet/minecraft/world/entity/Entity;m_142687_(Lnet/minecraft/world/entity/Entity$RemovalReason;)V",
+      "discard()V": "Lnet/minecraft/world/entity/Entity;m_146870_()V",
+      "kill()V": "Lnet/minecraft/world/entity/Entity;m_6074_()V",
+      "onClientRemoval()V": "Lnet/minecraft/world/entity/Entity;m_142036_()V",
+      "removeAfterChangingDimensions()V": "Lnet/minecraft/world/entity/Entity;m_6089_()V",
+      "onBelowWorld()V": "Lnet/minecraft/world/entity/Entity;m_6088_()V"
+    },
+    "com/example/transcenmod/mixin/GuiRenderMixin": {
+      "render(Lnet/minecraft/client/gui/GuiGraphics;F)V": "Lnet/minecraft/client/gui/Gui;m_280421_(Lnet/minecraft/client/gui/GuiGraphics;F)V"
+    },
+    "com/example/transcenmod/mixin/ClassInstanceMultiMapDefenseEntityMixin": {
+      "remove": "Lnet/minecraft/util/ClassInstanceMultiMap;remove(Ljava/lang/Object;)Z"
+    },
+    "com/example/transcenmod/mixin/EntitySectionDefenseEntityMixin": {
+      "remove(Lnet/minecraft/world/level/entity/EntityAccess;)Z": "Lnet/minecraft/world/level/entity/EntitySection;m_188355_(Lnet/minecraft/world/level/entity/EntityAccess;)Z",
+      "isEmpty()Z": "Lnet/minecraft/world/level/entity/EntitySection;m_156833_()Z"
+    },
+    "com/example/transcenmod/mixin/EntitySectionBanEntityMixin": {
+      "add(Lnet/minecraft/world/level/entity/EntityAccess;)V": "Lnet/minecraft/world/level/entity/EntitySection;m_188346_(Lnet/minecraft/world/level/entity/EntityAccess;)V"
+    },
+    "com/example/transcenmod/mixin/LivingEntityRendererMixin": {
+      "render(Lnet/minecraft/world/entity/LivingEntity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V": "Lnet/minecraft/client/renderer/entity/LivingEntityRenderer;m_7392_(Lnet/minecraft/world/entity/LivingEntity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V"
+    },
+    "com/example/transcenmod/mixin/RenderSystemFlipMixin": {
+      "flipFrame(J)V": "Lcom/mojang/blaze3d/systems/RenderSystem;flipFrame(J)V"
+    },
+    "com/example/transcenmod/mixin/PlayerAttackMixin": {
+      "attack(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/world/entity/player/Player;m_5706_(Lnet/minecraft/world/entity/Entity;)V"
+    },
+    "com/example/transcenmod/mixin/PlayerTickMixin": {
+      "tick()V": "Lnet/minecraft/world/entity/player/Player;m_8119_()V"
+    },
+    "com/example/transcenmod/mixin/EntityLookupBanEntityMixin": {
+      "add(Lnet/minecraft/world/level/entity/EntityAccess;)V": "Lnet/minecraft/world/level/entity/EntityLookup;m_156814_(Lnet/minecraft/world/level/entity/EntityAccess;)V"
+    },
+    "com/example/transcenmod/mixin/LevelRendererMixin": {
+      "renderLevel": "Lnet/minecraft/client/renderer/LevelRenderer;m_109599_(Lcom/mojang/blaze3d/vertex/PoseStack;FJZLnet/minecraft/client/Camera;Lnet/minecraft/client/renderer/GameRenderer;Lnet/minecraft/client/renderer/LightTexture;Lorg/joml/Matrix4f;)V",
+      "renderSky(Lcom/mojang/blaze3d/vertex/PoseStack;Lorg/joml/Matrix4f;FLnet/minecraft/client/Camera;ZLjava/lang/Runnable;)V": "Lnet/minecraft/client/renderer/LevelRenderer;m_202423_(Lcom/mojang/blaze3d/vertex/PoseStack;Lorg/joml/Matrix4f;FLnet/minecraft/client/Camera;ZLjava/lang/Runnable;)V"
+    },
+    "com/example/transcenmod/mixin/PersistentEntitySectionManagerDefenseEntityMixin": {
+      "stopTicking(Lnet/minecraft/world/level/entity/EntityAccess;)V": "Lnet/minecraft/world/level/entity/PersistentEntitySectionManager;m_157570_(Lnet/minecraft/world/level/entity/EntityAccess;)V",
+      "stopTracking(Lnet/minecraft/world/level/entity/EntityAccess;)V": "Lnet/minecraft/world/level/entity/PersistentEntitySectionManager;m_157580_(Lnet/minecraft/world/level/entity/EntityAccess;)V",
+      "unloadEntity(Lnet/minecraft/world/level/entity/EntityAccess;)V": "Lnet/minecraft/world/level/entity/PersistentEntitySectionManager;m_157585_(Lnet/minecraft/world/level/entity/EntityAccess;)V",
+      "removeSectionIfEmpty(JLnet/minecraft/world/level/entity/EntitySection;)V": "Lnet/minecraft/world/level/entity/PersistentEntitySectionManager;m_157509_(JLnet/minecraft/world/level/entity/EntitySection;)V"
+    },
+    "com/example/transcenmod/mixin/ServerLevelJoinMixin": {
+      "addEntity(Lnet/minecraft/world/entity/Entity;)Z": "Lnet/minecraft/server/level/ServerLevel;m_8872_(Lnet/minecraft/world/entity/Entity;)Z"
+    },
+    "com/example/transcenmod/mixin/ClientLevelJoinMixin": {
+      "addEntity(ILnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/client/multiplayer/ClientLevel;m_104739_(ILnet/minecraft/world/entity/Entity;)V",
+      "removeEntity(ILnet/minecraft/world/entity/Entity$RemovalReason;)V": "Lnet/minecraft/client/multiplayer/ClientLevel;m_171642_(ILnet/minecraft/world/entity/Entity$RemovalReason;)V"
+    },
+    "com/example/transcenmod/mixin/PlayerHealthMixin": {
+      "getHealth()F": "Lnet/minecraft/world/entity/LivingEntity;m_21223_()F"
+    },
+    "com/example/transcenmod/mixin/ServerLevelTickMixin": {
+      "tick(Ljava/util/function/BooleanSupplier;)V": "Lnet/minecraft/server/level/ServerLevel;m_8793_(Ljava/util/function/BooleanSupplier;)V"
+    },
+    "com/example/transcenmod/mixin/EntityLookupDefenseEntityMixin": {
+      "remove(Lnet/minecraft/world/level/entity/EntityAccess;)V": "Lnet/minecraft/world/level/entity/EntityLookup;m_156822_(Lnet/minecraft/world/level/entity/EntityAccess;)V"
+    },
+    "com/example/transcenmod/mixin/EntityTickListDefenseEntityMixin": {
+      "remove(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/world/level/entity/EntityTickList;m_156912_(Lnet/minecraft/world/entity/Entity;)V"
+    },
+    "com/example/transcenmod/mixin/AllReturnBossBarMixin": {
+      "<init>(Lnet/minecraft/network/chat/Component;Lnet/minecraft/world/BossEvent$BossBarColor;Lnet/minecraft/world/BossEvent$BossBarOverlay;)V": "Lnet/minecraft/server/level/ServerBossEvent;<init>(Lnet/minecraft/network/chat/Component;Lnet/minecraft/world/BossEvent$BossBarColor;Lnet/minecraft/world/BossEvent$BossBarOverlay;)V"
+    },
+    "com/example/transcenmod/mixin/LivingEntityMixin": {
+      "hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z": "Lnet/minecraft/world/entity/LivingEntity;m_6469_(Lnet/minecraft/world/damagesource/DamageSource;F)Z",
+      "die(Lnet/minecraft/world/damagesource/DamageSource;)V": "Lnet/minecraft/world/entity/LivingEntity;m_6667_(Lnet/minecraft/world/damagesource/DamageSource;)V",
+      "actuallyHurt(Lnet/minecraft/world/damagesource/DamageSource;F)V": "Lnet/minecraft/world/entity/LivingEntity;m_6475_(Lnet/minecraft/world/damagesource/DamageSource;F)V",
+      "kill()V": "Lnet/minecraft/world/entity/LivingEntity;m_6074_()V",
+      "remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V": "Lnet/minecraft/world/entity/LivingEntity;m_142687_(Lnet/minecraft/world/entity/Entity$RemovalReason;)V",
+      "isAlive()Z": "Lnet/minecraft/world/entity/LivingEntity;m_6084_()Z",
+      "onBelowWorld()V": "Lnet/minecraft/world/entity/LivingEntity;m_6088_()V"
+    },
+    "com/example/transcenmod/mixin/CommandsMixin": {
+      "<init>(Lnet/minecraft/commands/Commands$CommandSelection;Lnet/minecraft/commands/CommandBuildContext;)V": "Lnet/minecraft/commands/Commands;<init>(Lnet/minecraft/commands/Commands$CommandSelection;Lnet/minecraft/commands/CommandBuildContext;)V"
+    },
+    "com/example/transcenmod/mixin/MinecraftTickMixin": {
+      "clearLevel(Lnet/minecraft/client/gui/screens/Screen;)V": "Lnet/minecraft/client/Minecraft;m_91320_(Lnet/minecraft/client/gui/screens/Screen;)V",
+      "startAttack()Z": "Lnet/minecraft/client/Minecraft;m_202354_()Z",
+      "tick()V": "Lnet/minecraft/client/Minecraft;m_91398_()V",
+      "setScreen(Lnet/minecraft/client/gui/screens/Screen;)V": "Lnet/minecraft/client/Minecraft;m_91152_(Lnet/minecraft/client/gui/screens/Screen;)V"
+    },
+    "com/example/transcenmod/mixin/ClassInstanceMultiMapBanEntityMixin": {
+      "add": "Lnet/minecraft/util/ClassInstanceMultiMap;add(Ljava/lang/Object;)Z"
+    }
+  },
+  "data": {
+    "searge": {
+      "com/example/transcenmod/mixin/PersistentEntitySectionManagerBanEntityMixin": {
+        "addEntity(Lnet/minecraft/world/level/entity/EntityAccess;Z)Z": "Lnet/minecraft/world/level/entity/PersistentEntitySectionManager;m_157538_(Lnet/minecraft/world/level/entity/EntityAccess;Z)Z"
+      },
+      "com/example/transcenmod/mixin/PersistentEntitySectionManagerCallbackDefenseMixin": {
+        "onRemove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V": "Lnet/minecraft/world/level/entity/PersistentEntitySectionManager$Callback;m_142472_(Lnet/minecraft/world/entity/Entity$RemovalReason;)V"
+      },
+      "com/example/transcenmod/mixin/TransientEntitySectionManagerDefenseMixin": {
+        "removeSectionIfEmpty(JLnet/minecraft/world/level/entity/EntitySection;)V": "Lnet/minecraft/world/level/entity/TransientEntitySectionManager;m_157648_(JLnet/minecraft/world/level/entity/EntitySection;)V"
+      },
+      "com/example/transcenmod/mixin/TransientEntitySectionManagerCallbackDefenseMixin": {
+        "onRemove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V": "Lnet/minecraft/world/level/entity/TransientEntitySectionManager$Callback;m_142472_(Lnet/minecraft/world/entity/Entity$RemovalReason;)V"
+      },
+      "com/example/transcenmod/mixin/ServerLevelEntityCallbacksDefenseMixin": {
+        "onTrackingEnd(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/server/level/ServerLevel$EntityCallbacks;m_141981_(Lnet/minecraft/world/entity/Entity;)V",
+        "onTickingEnd(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/server/level/ServerLevel$EntityCallbacks;m_141983_(Lnet/minecraft/world/entity/Entity;)V",
+        "onDestroyed(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/server/level/ServerLevel$EntityCallbacks;m_141986_(Lnet/minecraft/world/entity/Entity;)V"
+      },
+      "com/example/transcenmod/mixin/ClientLevelEntityCallbacksDefenseMixin": {
+        "onTrackingEnd(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/client/multiplayer/ClientLevel$EntityCallbacks;m_141981_(Lnet/minecraft/world/entity/Entity;)V",
+        "onTickingEnd(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/client/multiplayer/ClientLevel$EntityCallbacks;m_141983_(Lnet/minecraft/world/entity/Entity;)V",
+        "onDestroyed(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/client/multiplayer/ClientLevel$EntityCallbacks;m_141986_(Lnet/minecraft/world/entity/Entity;)V"
+      },
+      "com/example/transcenmod/mixin/ServerChunkCacheDefenseMixin": {
+        "removeEntity(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/server/level/ServerChunkCache;m_8443_(Lnet/minecraft/world/entity/Entity;)V"
+      },
+      "com/example/transcenmod/mixin/ChunkMapDefenseMixin": {
+        "removeEntity(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/server/level/ChunkMap;m_140331_(Lnet/minecraft/world/entity/Entity;)V"
+      },
+      "com/example/transcenmod/mixin/ChunkMapTrackedEntityDefenseMixin": {
+        "broadcastRemoved()V": "Lnet/minecraft/server/level/ChunkMap$TrackedEntity;m_140482_()V"
+      },
+      "com/example/transcenmod/mixin/EntitySectionStorageDefenseMixin": {
+        "remove(J)V": "Lnet/minecraft/world/level/entity/EntitySectionStorage;m_156897_(J)V"
+      },
+      "com/example/transcenmod/mixin/EntityRemovalDefenseMixin": {
+        "setRemoved(Lnet/minecraft/world/entity/Entity$RemovalReason;)V": "Lnet/minecraft/world/entity/Entity;m_142467_(Lnet/minecraft/world/entity/Entity$RemovalReason;)V",
+        "isRemoved()Z": "Lnet/minecraft/world/entity/Entity;m_213877_()Z",
+        "isAlive()Z": "Lnet/minecraft/world/entity/Entity;m_6084_()Z",
+        "remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V": "Lnet/minecraft/world/entity/Entity;m_142687_(Lnet/minecraft/world/entity/Entity$RemovalReason;)V",
+        "discard()V": "Lnet/minecraft/world/entity/Entity;m_146870_()V",
+        "kill()V": "Lnet/minecraft/world/entity/Entity;m_6074_()V",
+        "onClientRemoval()V": "Lnet/minecraft/world/entity/Entity;m_142036_()V",
+        "removeAfterChangingDimensions()V": "Lnet/minecraft/world/entity/Entity;m_6089_()V",
+        "onBelowWorld()V": "Lnet/minecraft/world/entity/Entity;m_6088_()V"
+      },
+      "com/example/transcenmod/mixin/GuiRenderMixin": {
+        "render(Lnet/minecraft/client/gui/GuiGraphics;F)V": "Lnet/minecraft/client/gui/Gui;m_280421_(Lnet/minecraft/client/gui/GuiGraphics;F)V"
+      },
+      "com/example/transcenmod/mixin/ClassInstanceMultiMapDefenseEntityMixin": {
+        "remove": "Lnet/minecraft/util/ClassInstanceMultiMap;remove(Ljava/lang/Object;)Z"
+      },
+      "com/example/transcenmod/mixin/EntitySectionDefenseEntityMixin": {
+        "remove(Lnet/minecraft/world/level/entity/EntityAccess;)Z": "Lnet/minecraft/world/level/entity/EntitySection;m_188355_(Lnet/minecraft/world/level/entity/EntityAccess;)Z",
+        "isEmpty()Z": "Lnet/minecraft/world/level/entity/EntitySection;m_156833_()Z"
+      },
+      "com/example/transcenmod/mixin/EntitySectionBanEntityMixin": {
+        "add(Lnet/minecraft/world/level/entity/EntityAccess;)V": "Lnet/minecraft/world/level/entity/EntitySection;m_188346_(Lnet/minecraft/world/level/entity/EntityAccess;)V"
+      },
+      "com/example/transcenmod/mixin/LivingEntityRendererMixin": {
+        "render(Lnet/minecraft/world/entity/LivingEntity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V": "Lnet/minecraft/client/renderer/entity/LivingEntityRenderer;m_7392_(Lnet/minecraft/world/entity/LivingEntity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V"
+      },
+      "com/example/transcenmod/mixin/RenderSystemFlipMixin": {
+        "flipFrame(J)V": "Lcom/mojang/blaze3d/systems/RenderSystem;flipFrame(J)V"
+      },
+      "com/example/transcenmod/mixin/PlayerAttackMixin": {
+        "attack(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/world/entity/player/Player;m_5706_(Lnet/minecraft/world/entity/Entity;)V"
+      },
+      "com/example/transcenmod/mixin/PlayerTickMixin": {
+        "tick()V": "Lnet/minecraft/world/entity/player/Player;m_8119_()V"
+      },
+      "com/example/transcenmod/mixin/EntityLookupBanEntityMixin": {
+        "add(Lnet/minecraft/world/level/entity/EntityAccess;)V": "Lnet/minecraft/world/level/entity/EntityLookup;m_156814_(Lnet/minecraft/world/level/entity/EntityAccess;)V"
+      },
+      "com/example/transcenmod/mixin/LevelRendererMixin": {
+        "renderLevel": "Lnet/minecraft/client/renderer/LevelRenderer;m_109599_(Lcom/mojang/blaze3d/vertex/PoseStack;FJZLnet/minecraft/client/Camera;Lnet/minecraft/client/renderer/GameRenderer;Lnet/minecraft/client/renderer/LightTexture;Lorg/joml/Matrix4f;)V",
+        "renderSky(Lcom/mojang/blaze3d/vertex/PoseStack;Lorg/joml/Matrix4f;FLnet/minecraft/client/Camera;ZLjava/lang/Runnable;)V": "Lnet/minecraft/client/renderer/LevelRenderer;m_202423_(Lcom/mojang/blaze3d/vertex/PoseStack;Lorg/joml/Matrix4f;FLnet/minecraft/client/Camera;ZLjava/lang/Runnable;)V"
+      },
+      "com/example/transcenmod/mixin/PersistentEntitySectionManagerDefenseEntityMixin": {
+        "stopTicking(Lnet/minecraft/world/level/entity/EntityAccess;)V": "Lnet/minecraft/world/level/entity/PersistentEntitySectionManager;m_157570_(Lnet/minecraft/world/level/entity/EntityAccess;)V",
+        "stopTracking(Lnet/minecraft/world/level/entity/EntityAccess;)V": "Lnet/minecraft/world/level/entity/PersistentEntitySectionManager;m_157580_(Lnet/minecraft/world/level/entity/EntityAccess;)V",
+        "unloadEntity(Lnet/minecraft/world/level/entity/EntityAccess;)V": "Lnet/minecraft/world/level/entity/PersistentEntitySectionManager;m_157585_(Lnet/minecraft/world/level/entity/EntityAccess;)V",
+        "removeSectionIfEmpty(JLnet/minecraft/world/level/entity/EntitySection;)V": "Lnet/minecraft/world/level/entity/PersistentEntitySectionManager;m_157509_(JLnet/minecraft/world/level/entity/EntitySection;)V"
+      },
+      "com/example/transcenmod/mixin/ServerLevelJoinMixin": {
+        "addEntity(Lnet/minecraft/world/entity/Entity;)Z": "Lnet/minecraft/server/level/ServerLevel;m_8872_(Lnet/minecraft/world/entity/Entity;)Z"
+      },
+      "com/example/transcenmod/mixin/ClientLevelJoinMixin": {
+        "addEntity(ILnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/client/multiplayer/ClientLevel;m_104739_(ILnet/minecraft/world/entity/Entity;)V",
+        "removeEntity(ILnet/minecraft/world/entity/Entity$RemovalReason;)V": "Lnet/minecraft/client/multiplayer/ClientLevel;m_171642_(ILnet/minecraft/world/entity/Entity$RemovalReason;)V"
+      },
+      "com/example/transcenmod/mixin/PlayerHealthMixin": {
+        "getHealth()F": "Lnet/minecraft/world/entity/LivingEntity;m_21223_()F"
+      },
+      "com/example/transcenmod/mixin/ServerLevelTickMixin": {
+        "tick(Ljava/util/function/BooleanSupplier;)V": "Lnet/minecraft/server/level/ServerLevel;m_8793_(Ljava/util/function/BooleanSupplier;)V"
+      },
+      "com/example/transcenmod/mixin/EntityLookupDefenseEntityMixin": {
+        "remove(Lnet/minecraft/world/level/entity/EntityAccess;)V": "Lnet/minecraft/world/level/entity/EntityLookup;m_156822_(Lnet/minecraft/world/level/entity/EntityAccess;)V"
+      },
+      "com/example/transcenmod/mixin/EntityTickListDefenseEntityMixin": {
+        "remove(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/world/level/entity/EntityTickList;m_156912_(Lnet/minecraft/world/entity/Entity;)V"
+      },
+      "com/example/transcenmod/mixin/AllReturnBossBarMixin": {
+        "<init>(Lnet/minecraft/network/chat/Component;Lnet/minecraft/world/BossEvent$BossBarColor;Lnet/minecraft/world/BossEvent$BossBarOverlay;)V": "Lnet/minecraft/server/level/ServerBossEvent;<init>(Lnet/minecraft/network/chat/Component;Lnet/minecraft/world/BossEvent$BossBarColor;Lnet/minecraft/world/BossEvent$BossBarOverlay;)V"
+      },
+      "com/example/transcenmod/mixin/LivingEntityMixin": {
+        "hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z": "Lnet/minecraft/world/entity/LivingEntity;m_6469_(Lnet/minecraft/world/damagesource/DamageSource;F)Z",
+        "die(Lnet/minecraft/world/damagesource/DamageSource;)V": "Lnet/minecraft/world/entity/LivingEntity;m_6667_(Lnet/minecraft/world/damagesource/DamageSource;)V",
+        "actuallyHurt(Lnet/minecraft/world/damagesource/DamageSource;F)V": "Lnet/minecraft/world/entity/LivingEntity;m_6475_(Lnet/minecraft/world/damagesource/DamageSource;F)V",
+        "kill()V": "Lnet/minecraft/world/entity/LivingEntity;m_6074_()V",
+        "remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V": "Lnet/minecraft/world/entity/LivingEntity;m_142687_(Lnet/minecraft/world/entity/Entity$RemovalReason;)V",
+        "isAlive()Z": "Lnet/minecraft/world/entity/LivingEntity;m_6084_()Z",
+        "onBelowWorld()V": "Lnet/minecraft/world/entity/LivingEntity;m_6088_()V"
+      },
+      "com/example/transcenmod/mixin/CommandsMixin": {
+        "<init>(Lnet/minecraft/commands/Commands$CommandSelection;Lnet/minecraft/commands/CommandBuildContext;)V": "Lnet/minecraft/commands/Commands;<init>(Lnet/minecraft/commands/Commands$CommandSelection;Lnet/minecraft/commands/CommandBuildContext;)V"
+      },
+      "com/example/transcenmod/mixin/MinecraftTickMixin": {
+        "clearLevel(Lnet/minecraft/client/gui/screens/Screen;)V": "Lnet/minecraft/client/Minecraft;m_91320_(Lnet/minecraft/client/gui/screens/Screen;)V",
+        "startAttack()Z": "Lnet/minecraft/client/Minecraft;m_202354_()Z",
+        "tick()V": "Lnet/minecraft/client/Minecraft;m_91398_()V",
+        "setScreen(Lnet/minecraft/client/gui/screens/Screen;)V": "Lnet/minecraft/client/Minecraft;m_91152_(Lnet/minecraft/client/gui/screens/Screen;)V"
+      },
+      "com/example/transcenmod/mixin/ClassInstanceMultiMapBanEntityMixin": {
+        "add": "Lnet/minecraft/util/ClassInstanceMultiMap;add(Ljava/lang/Object;)Z"
+      }
+    }
+  }
+}
