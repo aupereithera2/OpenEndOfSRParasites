@@ -44,7 +44,7 @@
 - 我的世界（Minecraft）
 - JDK17.0.20（OpenJDK）
 - 全能生物（omni-mobs）
-- 实体移除器（entity eraser）
+- 实体橡皮（entity eraser）
 - 太极结束（end of taichi）
 - 奏杀（kanade's kill）
 - 试炼柱（the trial monolith）
