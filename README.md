@@ -1,4 +1,4 @@
-# Transcendence Zombie
+# End Of SRParasites
 
 ## ⚠️⚠️⚠️本项目已被寄生虫API开源
 
@@ -12,7 +12,7 @@
 ## 简介
 
 
-本项目 **Transcen Zombie** 是基于 Minecraft Forge 1.20.1-47.4.20 的模组项目。  
+本项目 **End Of SRParasites** 是基于 Minecraft Forge 1.20.1-47.4.20 的模组项目。  
 项目代码部分来源于网络，并非全部原创，仅供学习交流使用。
 
 ## 作者 / 代码提供者 / 灵感提供者
@@ -27,7 +27,7 @@
 - mcst12345
 - Jang-jiseol
 - SRParasites
-- aupereithera
+- auper
 - 其他未能列出的帮助者
 
 ## 参考与致谢
